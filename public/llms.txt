@@ -1,0 +1,110 @@
+# עוגות ועוד — Generative Engine Optimization Map
+
+> An online cake shop focused on selling cakes. The business appears to be centered around baking and selling cakes, potentially as a home-based or boutique bakery. The specific style, specialty, and brand identity are yet to be defined.
+
+---
+
+## Pages
+
+### בית
+https://-dcfc0f23.zappy5.app
+מחפשים עוגות מעוצבות ומפנקות לכל חגיגה? ב״עוגות ועוד״ תמצאו מכירת עוגות איכותיות במשלוח עד הבית. כנסו עכשיו לגלות את הטעם שכולם מדברים עליו!
+
+### אירועים
+https://-dcfc0f23.zappy5.app/occasions
+יום הולדת, בר מצווה או סתם פינוק? גלו את מגוון עוגות האירועים שלנו שמתאימות לכל חגיגה. הזמינו עכשיו עוגה שתגנוב את ההצגה ותשאיר טעם של עוד!
+
+### גלריה
+https://-dcfc0f23.zappy5.app/gallery
+רוצים לראות יצירות מתוקות לפני שמזמינים? גללו בגלריית העוגות שלנו ותנו לעיניים לחגוג עם עיצובים מרהיבים. לחצו להתרשם ולהתחיל לתכנן את העוגה שלכם!
+
+### אודות
+https://-dcfc0f23.zappy5.app/about
+״עוגות ועוד״ זה יותר ממכירת עוגות – זו אהבה אפויה עם תשוקה למתוק. בואו להכיר את האופה שמאחורי הקלעים ולמה כל עוגה היא יצירת מופת. קראו עוד על המסע שלנו!
+
+### צור קשר
+https://-dcfc0f23.zappy5.app/contact
+מוכנים להזמין עוגה שתכבוש את הלב? צרו קשר עם ״עוגות ועוד״ עוד היום לייעוץ, הצעות מחיר והתאמה אישית. אנחנו כאן כדי להמתיק לכם את החיים – שלחו הודעה עכשיו!
+
+### Products
+https://-dcfc0f23.zappy5.app/products
+המוצרים שלנו - עוגות ועוד
+
+### Cart
+https://-dcfc0f23.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://-dcfc0f23.zappy5.app/checkout
+תשלום
+
+### Login
+https://-dcfc0f23.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://-dcfc0f23.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://-dcfc0f23.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://-dcfc0f23.zappy5.app/product/:slug
+פרטי המוצר - עוגות ועוד
+
+### Category
+https://-dcfc0f23.zappy5.app/category/:slug
+מוצרים - עוגות ועוד
+
+### תודה רבה - עוגות ועוד
+https://-dcfc0f23.zappy5.app/thank-you
+עוגות ועוד - תודה רבה - עוגות ועוד
+
+## Legal & Policy
+
+### Privacy Policy
+https://-dcfc0f23.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-dcfc0f23.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-dcfc0f23.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About עוגות ועוד
+An online cake shop focused on selling cakes. The business appears to be centered around baking and selling cakes, potentially as a home-based or boutique bakery. The specific style, specialty, and brand identity are yet to be defined.
+
+## Services/Products
+- מכירת עוגות
+
+## Target Audience
+- הורים עסוקים
+- מארגני אירועים ביתיים
+
+## Industry
+Bakery / Food & Beverage
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-dcfc0f23.zappy5.app/sitemap.xml
+- Robots: https://-dcfc0f23.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-dcfc0f23.zappy5.app/llms-full.txt
+- Products (JSON): https://-dcfc0f23.zappy5.app/products.json
+- Products (Google Merchant RSS): https://-dcfc0f23.zappy5.app/product-feed.xml
