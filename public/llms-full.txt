@@ -2,13 +2,13 @@
 
 An online cake shop focused on selling cakes. The business appears to be centered around baking and selling cakes, potentially as a home-based or boutique bakery. The specific style, specialty, and brand identity are yet to be defined.
 
-Source: https://-dcfc0f23.zappy5.app
+Source: https://example.com
 
 ---
 
 ## הזמינו עוגות מושלמות ישירות הביתה — עוגות ועוד
 
-URL: https://-dcfc0f23.zappy5.app
+URL: https://example.com
 Description: מחפשים עוגות מעוצבות ומפנקות לכל חגיגה? ב״עוגות ועוד״ תמצאו מכירת עוגות איכותיות במשלוח עד הבית. כנסו עכשיו לגלות את הטעם שכולם מדברים עליו!
 
 הזמינו עוגות מושלמות ישירות הביתה — עוגות ועוד
@@ -447,7 +447,7 @@ Description: מחפשים עוגות מעוצבות ומפנקות לכל חגי
 
 ## עוגות מדהימות לכל אירוע שתחגגו — עוגות ועוד
 
-URL: https://-dcfc0f23.zappy5.app/occasions
+URL: https://example.com/occasions
 Description: יום הולדת, בר מצווה או סתם פינוק? גלו את מגוון עוגות האירועים שלנו שמתאימות לכל חגיגה. הזמינו עכשיו עוגה שתגנוב את ההצגה ותשאיר טעם של עוד!
 
 עוגות מדהימות לכל אירוע שתחגגו — עוגות ועוד
@@ -971,7 +971,7 @@ Description: יום הולדת, בר מצווה או סתם פינוק? גלו �
 
 ## הציצו לקולקציית העוגות הכי שוות — עוגות ועוד
 
-URL: https://-dcfc0f23.zappy5.app/gallery
+URL: https://example.com/gallery
 Description: רוצים לראות יצירות מתוקות לפני שמזמינים? גללו בגלריית העוגות שלנו ותנו לעיניים לחגוג עם עיצובים מרהיבים. לחצו להתרשם ולהתחיל לתכנן את העוגה שלכם!
 
 הציצו לקולקציית העוגות הכי שוות — עוגות ועוד
@@ -1422,7 +1422,7 @@ Description: רוצים לראות יצירות מתוקות לפני שמזמי
 
 ## הסיפור המתוק מאחורי כל ביס — עוגות ועוד
 
-URL: https://-dcfc0f23.zappy5.app/about
+URL: https://example.com/about
 Description: ״עוגות ועוד״ זה יותר ממכירת עוגות – זו אהבה אפויה עם תשוקה למתוק. בואו להכיר את האופה שמאחורי הקלעים ולמה כל עוגה היא יצירת מופת. קראו עוד על המסע שלנו!
 
 הסיפור המתוק מאחורי כל ביס — עוגות ועוד
@@ -1850,7 +1850,7 @@ Description: ״עוגות ועוד״ זה יותר ממכירת עוגות – �
 
 ## דברו איתנו והזמינו את העוגה המושלמת — עוגות ועוד
 
-URL: https://-dcfc0f23.zappy5.app/contact
+URL: https://example.com/contact
 Description: מוכנים להזמין עוגה שתכבוש את הלב? צרו קשר עם ״עוגות ועוד״ עוד היום לייעוץ, הצעות מחיר והתאמה אישית. אנחנו כאן כדי להמתיק לכם את החיים – שלחו הודעה עכשיו!
 
 דברו איתנו והזמינו את העוגה המושלמת — עוגות ועוד
@@ -2317,7 +2317,7 @@ Description: מוכנים להזמין עוגה שתכבוש את הלב? צרו
 
 ## מוצרים
 
-URL: https://-dcfc0f23.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - עוגות ועוד
 
 מוצרים - עוגות ועוד
@@ -2573,7 +2573,7 @@ Description: המוצרים שלנו - עוגות ועוד
 
 ## עגלת קניות
 
-URL: https://-dcfc0f23.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - עוגות ועוד
@@ -2805,7 +2805,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://-dcfc0f23.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - עוגות ועוד
@@ -3223,7 +3223,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://-dcfc0f23.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - עוגות ועוד
@@ -3462,7 +3462,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://-dcfc0f23.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - עוגות ועוד
@@ -3856,7 +3856,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://-dcfc0f23.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - עוגות ועוד
@@ -4112,7 +4112,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://-dcfc0f23.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - עוגות ועוד
@@ -4397,7 +4397,7 @@ Description: מדיניות החזרת מוצרים - זכויותיכם להח�
 
 ## פרטי המוצר
 
-URL: https://-dcfc0f23.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - עוגות ועוד
 
 פרטי המוצר - עוגות ועוד
@@ -4631,7 +4631,7 @@ Description: פרטי המוצר - עוגות ועוד
 
 ## מוצרים
 
-URL: https://-dcfc0f23.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - עוגות ועוד
 
 מוצרים - עוגות ועוד
@@ -4889,7 +4889,7 @@ Description: מוצרים - עוגות ועוד
 
 ## מדיניות פרטיות
 
-URL: https://-dcfc0f23.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -5165,7 +5165,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-dcfc0f23.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -5450,7 +5450,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-dcfc0f23.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5754,7 +5754,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה רבה - עוגות ועוד
 
-URL: https://-dcfc0f23.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: עוגות ועוד - תודה רבה - עוגות ועוד
 
 תודה רבה - עוגות ועוד
